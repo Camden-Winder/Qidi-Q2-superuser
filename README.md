@@ -1,3 +1,6 @@
+** This project has been arcived 2026.12.12**
+I've moved to mainline and am unable to maintain this project anymore.
+
 # Qidi Q2 Superuser
 
 Everything I use to turn a stock Qidi Q2 into a faster, cleaner, more capable printer. The All-in-One Installer handles setup from a single SSH command — no hand-editing config files.
