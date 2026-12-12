@@ -1,4 +1,5 @@
-** This project has been arcived 2026.12.12**
+**This project has been arcived 2026.12.12**
+
 I've moved to mainline and am unable to maintain this project anymore.
 
 # Qidi Q2 Superuser
